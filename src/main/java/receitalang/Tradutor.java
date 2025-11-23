@@ -99,10 +99,10 @@ public class Tradutor {
         code = code.replaceAll("\\bPRA CADA PORCAO\\s*(\\([^)]*\\))", "for$1 {");
 
         // tipos
-        code = code.replaceAll("\\bCOLHER CHÁ\\b", "int");
-        code = code.replaceAll("\\bCOLHER CHA\\b", "int");
-        code = code.replaceAll("\\bCOLHER CAFÉ\\b", "long");
-        code = code.replaceAll("\\bCOLHER CAFE\\b", "long");
+        code = code.replaceAll("\\bCOLHER CAFÉ\\b", "int");
+        code = code.replaceAll("\\bCOLHER CAFE\\b", "int");
+        code = code.replaceAll("\\bCOLHER CHÁ\\b", "long");
+        code = code.replaceAll("\\bCOLHER CHA\\b", "long");
         code = code.replaceAll("\\bCOLHER SOBREMESA\\b", "float");
         code = code.replaceAll("\\bCOLHER SOPA\\b", "double");
         code = code.replaceAll("\\bXÍCARA\\b", "String");
@@ -134,8 +134,8 @@ public class Tradutor {
     }
 
     private static final Map<String, String> TYPE_MAP = Map.ofEntries(
-            Map.entry(normalizeKey("COLHER CHÁ"), "int"),
-            Map.entry(normalizeKey("COLHER CAFÉ"), "long"),
+            Map.entry(normalizeKey("COLHER CAFÉ"), "int"),
+            Map.entry(normalizeKey("COLHER CHÁ"), "long"),
             Map.entry(normalizeKey("COLHER SOBREMESA"), "float"),
             Map.entry(normalizeKey("COLHER SOPA"), "double"),
             Map.entry(normalizeKey("XÍCARA"), "String"),

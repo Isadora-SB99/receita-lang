@@ -2,9 +2,9 @@ MISE EN PLACE
 
 XICARA nomeChef = "Isadora";
 
-COLHER CHÁ porcoes = 3;
+COLHER CAFÉ porcoes = 3;
 COLHER SOPA temperatura = 25.5;
-COLHER CHÁ tempo = 10;
+COLHER CAFÉ tempo = 10;
 
 LER RECEITA("Bem-vinda, " + nomeChef);
 
@@ -20,7 +20,7 @@ MEXE ATÉ (porcoes < 5)
     porcoes = porcoes JUNTE 1;
 SERVIR
 
-PRA CADA PORÇÃO (COLHER CHA i = 0; i < porcoes; i = i JUNTE 1)
+PRA CADA PORÇÃO (COLHER CAFE i = 0; i < porcoes; i = i JUNTE 1)
     LER RECEITA("Mexendo a porção: ");
     LER RECEITA(i);
 SERVIR
@@ -39,7 +39,7 @@ CRIAR RECEITA XICARA saborEspecial(XÍCARA ingrediente)
     TIRAR DO FORNO ingrediente;
 SERVIR
 
-CRIAR RECEITA VENTO remedioPraTosse(COLHER CHA mel, COLHER CHA limao)
-    COLHER CHA resultado = mel JUNTE limao;
+CRIAR RECEITA VENTO remedioPraTosse(COLHER CAFE mel, COLHER CAFE limao)
+    COLHER CAFE resultado = mel JUNTE limao;
     LER RECEITA(resultado);
 SERVIR
