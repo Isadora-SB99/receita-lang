@@ -1,0 +1,45 @@
+MISE EN PLACE
+
+XICARA nomeChef = "Isadora";
+
+COLHER CHÁ porcoes = 3;
+COLHER SOPA temperatura = 25.5;
+COLHER CHÁ tempo = 10;
+
+LER RECEITA("Bem-vinda, " + nomeChef);
+
+É DE VÓ? (porcoes > 0)
+    LER RECEITA("Ainda há porções para cozinhar!");
+SE DESANDAR (temperatura > 30)
+    LER RECEITA("Tá quente demais!");
+NÃO É DE VÓ
+    LER RECEITA("Sem porções, nada de comida!");
+SERVIR
+
+MEXE ATÉ (porcoes < 5)
+    porcoes = porcoes JUNTE 1;
+SERVIR
+
+PRA CADA PORÇÃO (COLHER CHA i = 0; i < porcoes; i = i JUNTE 1)
+    LER RECEITA("Mexendo a porção: ");
+    LER RECEITA(i);
+SERVIR
+
+XICARA resultado = saborEspecial("A");
+
+remedioPraTosse(3, 1);
+
+LER RECEITA(resultado);
+
+SERVIR
+
+CRIAR RECEITA XICARA saborEspecial(XÍCARA ingrediente)
+    LER RECEITA("Criando receita com ingrediente especial: ");
+    LER RECEITA(ingrediente);
+    TIRAR DO FORNO ingrediente;
+SERVIR
+
+CRIAR RECEITA VENTO remedioPraTosse(COLHER CHA mel, COLHER CHA limao)
+    COLHER CHA resultado = mel JUNTE limao;
+    LER RECEITA(resultado);
+SERVIR

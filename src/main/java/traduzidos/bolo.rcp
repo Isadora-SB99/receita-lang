@@ -1,0 +1,9 @@
+MISANPLACE
+    LER RECEITA ("Digite o nome do chef:");
+
+    XICARA nomeChef = ANOTAR NO CADERNINHO(nomeChef);
+
+    LER RECEITA nomeChef;
+
+    TIRAR DO FORNO;
+SERVIR
